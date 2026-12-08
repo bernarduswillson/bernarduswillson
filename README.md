@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/profile-session-transparent-mobile.svg">
-  <img src="./assets/profile-session-transparent.svg" width="920" alt="Bernardus Willson. Full-stack software engineer based in Jakarta, Indonesia. Solving problems to drive real business impact.">
+  <source media="(max-width: 600px)" srcset="./assets/profile-session-borderless-mobile.svg">
+  <img src="./assets/profile-session-borderless.svg" width="920" alt="Bernardus Willson. Full-stack software engineer based in Jakarta, Indonesia. Solving problems to drive real business impact.">
 </picture>
 
 <h1>📈 Stats</h1>
