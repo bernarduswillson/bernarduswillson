@@ -6,7 +6,6 @@
       font-family: 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Consolas, monospace;
       font-size: 16px;
       font-weight: 500;
-      --terminal: #f6f8fa;
       --frame: #b9c4d1;
       --prompt: #e6ebf1;
       --ink: #24292f;
@@ -19,7 +18,6 @@
     }
     @media (prefers-color-scheme: dark) {
       svg {
-        --terminal: #212631;
         --frame: #3d4553;
         --prompt: #37383c;
         --ink: #eff0f2;
@@ -59,7 +57,7 @@
       <rect class="typing-mask" x="39" y="94" width="250" height="28"/>
     </clipPath>
   </defs>
-  <rect x="4.5" y="6.5" width="451" height="457" rx="8" fill="var(--terminal)" stroke="var(--frame)"/>
+  <rect x="4.5" y="6.5" width="451" height="457" rx="8" fill="none" stroke="var(--frame)"/>
 
   <path d="M31 24H17Q12 24 12 29V61Q12 66 17 66H443Q448 66 448 61V29Q448 24 443 24H189"
         fill="none" stroke="var(--accent-line)" stroke-width="1.3"/>
