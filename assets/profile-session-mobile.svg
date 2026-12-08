@@ -6,9 +6,33 @@
       font-family: 'SF Mono', SFMono-Regular, ui-monospace, Menlo, Consolas, monospace;
       font-size: 16px;
       font-weight: 500;
+      --terminal: #f6f8fa;
+      --frame: #b9c4d1;
+      --prompt: #e6ebf1;
+      --ink: #24292f;
+      --muted: #47566a;
+      --accent: #9a431e;
+      --accent-line: #aa5932;
+      --success: #216e4e;
+      --line: #788798;
+      --cursor: #47566a;
     }
-    .text { fill: #eff0f2; }
-    .muted { fill: #acb4c2; }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --terminal: #212631;
+        --frame: #3d4553;
+        --prompt: #37383c;
+        --ink: #eff0f2;
+        --muted: #acb4c2;
+        --accent: #ec9673;
+        --accent-line: #d58464;
+        --success: #99c7ae;
+        --line: #8a929e;
+        --cursor: #b6becb;
+      }
+    }
+    .text { fill: var(--ink); }
+    .muted { fill: var(--muted); }
     .typing-caret, .searching { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
       .typing-mask { animation: type .72s steps(26, end) backwards; }
@@ -35,38 +59,38 @@
       <rect class="typing-mask" x="39" y="94" width="250" height="28"/>
     </clipPath>
   </defs>
-  <rect x=".5" y=".5" width="459" height="469" rx="8" fill="#212631" stroke="#3d4553"/>
+  <rect x="4.5" y="6.5" width="451" height="457" rx="8" fill="var(--terminal)" stroke="var(--frame)"/>
 
   <path d="M31 24H17Q12 24 12 29V61Q12 66 17 66H443Q448 66 448 61V29Q448 24 443 24H189"
-        fill="none" stroke="#d58464" stroke-width="1.3"/>
-  <text x="41" y="30" fill="#ec9673" font-weight="700">profile.session</text>
+        fill="none" stroke="var(--accent-line)" stroke-width="1.3"/>
+  <text x="41" y="30" fill="var(--accent)" font-weight="700">profile.session</text>
   <text class="muted" x="25" y="52">~/bernarduswillson</text>
   <text class="muted" x="435" y="52" text-anchor="end">README.md</text>
 
-  <rect x="12" y="92" width="436" height="34" fill="#37383c"/>
-  <path d="M21 103l5 6-5 6" fill="none" stroke="#aeb5bf" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="12" y="92" width="436" height="34" fill="var(--prompt)"/>
+  <path d="M21 103l5 6-5 6" fill="none" stroke="var(--muted)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
   <text class="text" x="39" y="115" font-weight="700" textLength="250" clip-path="url(#typed)">Who’s behind this profile?</text>
-  <rect class="typing-caret" x="39" y="99" width="8" height="18" fill="#b6becb"/>
+  <rect class="typing-caret" x="39" y="99" width="8" height="18" fill="var(--cursor)"/>
 
   <g class="fetch">
-    <circle cx="23" cy="148" r="3.4" fill="#99c7ae"/>
+    <circle cx="23" cy="148" r="3.4" fill="var(--success)"/>
     <text class="text" x="39" y="153"><tspan font-weight="700">Fetch</tspan>(github.com/bernarduswillson)</text>
   </g>
   <g class="fetch-result">
-    <path d="M39 160v10h8" fill="none" stroke="#768296" stroke-width="1.2"/>
+    <path d="M39 160v10h8" fill="none" stroke="var(--line)" stroke-width="1.2"/>
     <text class="muted" x="56" y="174">Received 201.0KB (200 OK)</text>
   </g>
   <g class="search">
-    <circle cx="23" cy="199" r="3.4" fill="#99c7ae"/>
+    <circle cx="23" cy="199" r="3.4" fill="var(--success)"/>
     <text class="text" x="39" y="204"><tspan font-weight="700">Web Search</tspan>("Bernardus Willson LinkedIn")</text>
   </g>
   <text class="muted searching" x="56" y="225">Searching…</text>
   <g class="search-result">
-    <path d="M39 211v10h8" fill="none" stroke="#768296" stroke-width="1.2"/>
+    <path d="M39 211v10h8" fill="none" stroke="var(--line)" stroke-width="1.2"/>
     <text class="muted" x="56" y="225">Did 1 search in 2s</text>
   </g>
   <g class="reply">
-    <circle cx="23" cy="255" r="4" fill="#eff0f2"/>
+    <circle cx="23" cy="255" r="4" fill="var(--ink)"/>
     <text class="text" x="39" y="262" font-weight="700">Bernardus Willson</text>
   </g>
   <text class="text summary" x="39" y="285">
@@ -76,13 +100,13 @@
     <tspan x="39" dy="22">business impact.</tspan>
   </text>
   <g class="elapsed">
-    <path d="M24 374v10m-4-7 8 4m-8 0 8-4" fill="none" stroke="#acb4c2" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M24 374v10m-4-7 8 4m-8 0 8-4" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-linecap="round"/>
     <text class="muted" x="39" y="385">Brewed for 2s</text>
   </g>
 
   <g class="ready">
-    <path d="M12 411.5H448M12 451.5H448" stroke="#8a929e"/>
-    <path d="M21 426l5 6-5 6" fill="none" stroke="#eff0f2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect class="cursor" x="36" y="423" width="9" height="18" fill="#b6becb"/>
+    <path d="M12 411.5H448M12 451.5H448" stroke="var(--line)"/>
+    <path d="M21 426l5 6-5 6" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect class="cursor" x="36" y="423" width="9" height="18" fill="var(--cursor)"/>
   </g>
 </svg>
