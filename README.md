@@ -1,6 +1,7 @@
-# 😁 Welcome to bewe's Repo
-
-I’m an undergraduate Computer Science student from the School of Electrical Engineering and Informatics at Bandung Institute of Technology. I’m currently in my 7th semester and interested in computer-related things such as web development and software development. I consistently seek opportunities to develop my soft and hard skills through volunteers, committees, and projects.
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile-session-mobile.svg">
+  <img src="./assets/profile-session.svg" width="920" alt="Bernardus Willson. Full-stack software engineer based in Jakarta, Indonesia. Solving problems to drive real business impact.">
+</picture>
 
 <h1>📈 Stats</h1>
 
